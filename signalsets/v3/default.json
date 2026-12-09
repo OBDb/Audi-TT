@@ -2604,7 +2604,7 @@
   ]},
 { "hdr": "7E1", "dbg": true, "cmd": {"22": "3841"}, "freq": 5,
   "signals": [
-    {"id": "TT_ODO_TCM_1", "path": "Trips", "fmt": { "len": 32, "blsb": true, "max": 4294967295, "unit": "kilometers" }, "name": "Odometer (TCM #1)", "suggestedMetric": "odometer"}
+    {"id": "TT_ODO_TCM_1", "path": "Trips", "fmt": { "len": 32, "blsb": true, "max": 4294967295, "unit": "kilometers" }, "name": "Odometer (TCM #1)"}
   ]},
 { "hdr": "7E1", "cmd": {"22": "3887"}, "freq": 1, "dbgfilter": { "to": 2014, "from": 2018 },
   "signals": [
